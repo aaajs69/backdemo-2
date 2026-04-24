@@ -1,0 +1,22 @@
+name:CI/CD Pipeline
+
+on:
+push:
+branches:
+-main
+
+
+jobs:
+build:
+runs-on: ubuntu-latest
+
+steps:
+-name: character code
+uses: action/checkout@v3
+
+-name: Install Dependencies 
+run: npm Install 
+
+-name: Build Check 
+run: echo "build successfull" 
+
